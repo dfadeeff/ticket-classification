@@ -1,0 +1,7 @@
+[
+  { "id": "T-101", "subject": "Payment processing completely down", "body": "Checkout is failing for all customers since 09:15. Roughly 5,000 customers affected, revenue impact around $20k/hour. On-call engineer paged." },
+  { "id": "T-102", "subject": "Login page shows blank screen on Safari after release", "body": "Since the v5.1 release this morning, Safari users see a blank login page. Customer-facing. Used to work fine, now broken for all Safari traffic." },
+  { "id": "T-103", "subject": "Provision laptops and accounts for 3 contractors", "body": "Three contractors start next Monday. Need standard access provisioned and onboarding completed." },
+  { "id": "T-104", "subject": "Request: bulk CSV import for the admin panel", "body": "It would be good to support importing users via CSV. Several customers asked. Not urgent, maybe next quarter." },
+  { "id": "T-105", "subject": "Question about webhook retry behavior", "body": "Can we configure how many times failed webhooks are retried? We are seeing duplicate deliveries." }
+]
